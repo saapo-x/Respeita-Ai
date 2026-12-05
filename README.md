@@ -1,7 +1,7 @@
 # Respeita Aí!
 
 <p align="right">
-  <img src="app/src/main/mipmap-hdpi/respeita_ai_icone.webp" alt="Tela Inicial" width="200" />
+  <img src="app/src/main/res/mipmap-hdpi/respeita_ai_icone_foreground.webp" alt="Tela Inicial" width="200" />
 </p>
 
 Repositório oficial do aplicativo android Respeita aí, que tem como objetivo ajudar estudantes vítimas de bullying.
