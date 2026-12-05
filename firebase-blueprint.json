@@ -1,0 +1,416 @@
+{
+  "entities": {
+    "SchoolCodeLookup": {
+      "title": "SchoolCodeLookup",
+      "description": "Maps a student access code (ESC-XXXX) to a schoolId and schoolName without exposing administrative metadata.",
+      "type": "object",
+      "properties": {
+        "schoolId": {
+          "type": "string",
+          "description": "Identifier of the linked school."
+        },
+        "schoolName": {
+          "type": "string",
+          "description": "Display name of the linked school."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["schoolId", "schoolName", "createdAt"]
+    },
+    "SchoolPanelCodeLookup": {
+      "title": "SchoolPanelCodeLookup",
+      "description": "Maps a high-entropy panel join code (PNL-XXXX-XXXX) to a schoolId and schoolName for staff onboarding.",
+      "type": "object",
+      "properties": {
+        "schoolId": {
+          "type": "string",
+          "description": "Identifier of the linked school."
+        },
+        "schoolName": {
+          "type": "string",
+          "description": "Display name of the linked school."
+        },
+        "ownerUid": {
+          "type": "string",
+          "description": "UID of the school creator."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["schoolId", "schoolName", "ownerUid", "createdAt"]
+    },
+    "SchoolPanelPasswordLookup": {
+      "title": "SchoolPanelPasswordLookup",
+      "description": "Maps a unique SHA-256 panel password hash to a schoolId and schoolName, guaranteeing no two schools share the same password.",
+      "type": "object",
+      "properties": {
+        "schoolId": {
+          "type": "string",
+          "description": "Identifier of the linked school."
+        },
+        "schoolName": {
+          "type": "string",
+          "description": "Display name of the linked school."
+        },
+        "ownerUid": {
+          "type": "string",
+          "description": "UID of the school creator."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["schoolId", "schoolName", "ownerUid", "createdAt"]
+    },
+    "School": {
+      "title": "School",
+      "description": "Tenant document representing an educational institution.",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Official or common school name."
+        },
+        "city": {
+          "type": "string",
+          "description": "City name."
+        },
+        "state": {
+          "type": "string",
+          "description": "Brazilian state UF code."
+        },
+        "accessCode": {
+          "type": "string",
+          "description": "Current student invitation code (ESC-XXXX)."
+        },
+        "panelCode": {
+          "type": "string",
+          "description": "Current staff panel join code (PNL-XXXX-XXXX)."
+        },
+        "panelPasswordHash": {
+          "type": "string",
+          "description": "Optional SHA-256 hash of the school's panel password."
+        },
+        "ownerUid": {
+          "type": "string",
+          "description": "UID of the administrator who created the school."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["name", "city", "state", "accessCode", "panelCode", "ownerUid", "createdAt", "updatedAt"]
+    },
+    "SchoolAdmin": {
+      "title": "SchoolAdmin",
+      "description": "Authorized staff or owner record inside a school tenant.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the administrator."
+        },
+        "schoolId": {
+          "type": "string",
+          "description": "Parent school ID."
+        },
+        "schoolName": {
+          "type": "string",
+          "description": "Denormalized school name."
+        },
+        "city": {
+          "type": "string",
+          "description": "Denormalized school city."
+        },
+        "state": {
+          "type": "string",
+          "description": "Denormalized school state UF."
+        },
+        "role": {
+          "type": "string",
+          "enum": ["owner", "staff"],
+          "description": "Role within the school panel."
+        },
+        "panelCode": {
+          "type": "string",
+          "description": "Panel code validated during admin creation (when joining via code)."
+        },
+        "panelPasswordHash": {
+          "type": "string",
+          "description": "Panel password hash validated during admin creation (when joining via password)."
+        },
+        "joinedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["uid", "schoolId", "schoolName", "city", "state", "role", "joinedAt"]
+    },
+    "AdminSchoolMembership": {
+      "title": "AdminSchoolMembership",
+      "description": "User-scoped index of schools managed by the authenticated staff member.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the administrator."
+        },
+        "schoolId": {
+          "type": "string",
+          "description": "School ID."
+        },
+        "schoolName": {
+          "type": "string",
+          "description": "School name."
+        },
+        "city": {
+          "type": "string",
+          "description": "School city."
+        },
+        "state": {
+          "type": "string",
+          "description": "School state UF."
+        },
+        "role": {
+          "type": "string",
+          "enum": ["owner", "staff"],
+          "description": "Role within the school panel."
+        },
+        "joinedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["uid", "schoolId", "schoolName", "city", "state", "role", "joinedAt"]
+    },
+    "StudentLinkedSchool": {
+      "title": "StudentLinkedSchool",
+      "description": "User-scoped record linking a Google account to a school via student access code so it persists across sessions and devices.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the student."
+        },
+        "schoolId": {
+          "type": "string",
+          "description": "Linked school ID."
+        },
+        "schoolName": {
+          "type": "string",
+          "description": "School display name."
+        },
+        "accessCode": {
+          "type": "string",
+          "description": "Validated student access code (ESC-XXXX)."
+        },
+        "linkedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["uid", "schoolId", "schoolName", "accessCode", "linkedAt"]
+    },
+    "BullyingReport": {
+      "title": "BullyingReport",
+      "description": "Anonymous bullying report scoped to a school tenant without any reporter PII.",
+      "type": "object",
+      "properties": {
+        "protocolCode": {
+          "type": "string",
+          "description": "Human-readable protocol tracking code (PRT-XXXX-XXXX)."
+        },
+        "schoolId": {
+          "type": "string",
+          "description": "Target school ID."
+        },
+        "schoolName": {
+          "type": "string",
+          "description": "Denormalized school name for student history."
+        },
+        "reporterUid": {
+          "type": "string",
+          "description": "Opaque Firebase Auth UID used solely for security rules isolation."
+        },
+        "category": {
+          "type": "string",
+          "enum": ["fisico", "verbal", "cyberbullying", "exclusao", "ameaca"],
+          "description": "Report category."
+        },
+        "severity": {
+          "type": "string",
+          "enum": ["baixa", "media", "urgente"],
+          "description": "Urgency level."
+        },
+        "location": {
+          "type": "string",
+          "enum": ["sala_de_aula", "patio", "redes_sociais", "transporte", "outro"],
+          "description": "Approximate location of occurrence."
+        },
+        "incidentPeriod": {
+          "type": "string",
+          "description": "Date or period when the incident occurred."
+        },
+        "description": {
+          "type": "string",
+          "description": "Anonymous narrative (20 to 2000 characters)."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["recebida", "em_analise", "em_acompanhamento", "resolvida"],
+          "description": "Current workflow status."
+        },
+        "lastMessageSenderRole": {
+          "type": "string",
+          "enum": ["aluno", "escola"],
+          "description": "Optional role of the sender of the latest anonymous chat message."
+        },
+        "lastMessageAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Optional server timestamp of the latest chat message."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "protocolCode",
+        "schoolId",
+        "schoolName",
+        "reporterUid",
+        "category",
+        "severity",
+        "location",
+        "incidentPeriod",
+        "description",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ReportMessage": {
+      "title": "ReportMessage",
+      "description": "Immutable anonymous message exchanged between student and school staff.",
+      "type": "object",
+      "properties": {
+        "senderRole": {
+          "type": "string",
+          "enum": ["aluno", "escola"],
+          "description": "Role of the message author."
+        },
+        "text": {
+          "type": "string",
+          "description": "Message body (1 to 1000 characters)."
+        },
+        "reporterUid": {
+          "type": "string",
+          "description": "Opaque reporter UID matching the parent report."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["senderRole", "text", "reporterUid", "createdAt"]
+    },
+    "UserReportRef": {
+      "title": "UserReportRef",
+      "description": "User-scoped index entry linking an anonymous report to its schoolId for resilient lookup.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Opaque reporter UID."
+        },
+        "schoolId": {
+          "type": "string",
+          "description": "Target school ID."
+        },
+        "reportId": {
+          "type": "string",
+          "description": "Report document ID."
+        },
+        "protocolCode": {
+          "type": "string",
+          "description": "Human-readable protocol tracking code."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["uid", "schoolId", "reportId", "protocolCode", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/schoolCodes/{studentCode}": {
+      "schema": { "$ref": "#/entities/SchoolCodeLookup" },
+      "description": "Point-lookup index for student school access codes."
+    },
+    "/schoolPanelCodes/{panelCode}": {
+      "schema": { "$ref": "#/entities/SchoolPanelCodeLookup" },
+      "description": "Point-lookup index for staff panel join codes."
+    },
+    "/schoolPanelPasswords/{passwordHash}": {
+      "schema": { "$ref": "#/entities/SchoolPanelPasswordLookup" },
+      "description": "Point-lookup and uniqueness index for school panel passwords."
+    },
+    "/schools/{schoolId}": {
+      "schema": { "$ref": "#/entities/School" },
+      "description": "School tenant configuration and active codes."
+    },
+    "/schools/{schoolId}/admins/{adminUid}": {
+      "schema": { "$ref": "#/entities/SchoolAdmin" },
+      "description": "Authorized staff members for a school tenant."
+    },
+    "/users/{uid}/adminSchools/{schoolId}": {
+      "schema": { "$ref": "#/entities/AdminSchoolMembership" },
+      "description": "Per-user list of schools administered by the signed-in staff user."
+    },
+    "/users/{uid}/linkedSchools/{schoolId}": {
+      "schema": { "$ref": "#/entities/StudentLinkedSchool" },
+      "description": "Per-user list of schools linked to the signed-in student Google account."
+    },
+    "/users/{uid}/myReports/{reportId}": {
+      "schema": { "$ref": "#/entities/UserReportRef" },
+      "description": "Per-user index of submitted report references for resilient lookup."
+    },
+    "/schools/{schoolId}/reports/{reportId}": {
+      "schema": { "$ref": "#/entities/BullyingReport" },
+      "description": "Anonymous bullying reports isolated per school tenant."
+    },
+    "/schools/{schoolId}/reports/{reportId}/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/ReportMessage" },
+      "description": "Immutable anonymous two-way messages for a report."
+    }
+  }
+}

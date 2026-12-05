@@ -1,0 +1,6 @@
+{
+  "name": "Respeita aí!",
+  "description": "Canal anônimo de denúncias escolares multi-instituição com acompanhamento por protocolo e painel de gestão escolar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,367 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.aistudio.vozsegura.vxkrmq"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="24"
+8-->INJECTED
+9        android:targetSdkVersion="36" />
+9-->INJECTED
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:5:5-67
+11-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:23:5-79
+12-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:23:22-76
+13    <uses-permission android:name="android.permission.USE_BIOMETRIC" /> <!-- suppress DeprecatedClassUsageInspection -->
+13-->[androidx.biometric:biometric:1.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/0c2a23752279cc424c5319a162f1d6b4/transformed/biometric-1.1.0/AndroidManifest.xml:24:5-72
+13-->[androidx.biometric:biometric:1.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/0c2a23752279cc424c5319a162f1d6b4/transformed/biometric-1.1.0/AndroidManifest.xml:24:22-69
+14    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+14-->[androidx.biometric:biometric:1.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/0c2a23752279cc424c5319a162f1d6b4/transformed/biometric-1.1.0/AndroidManifest.xml:27:5-74
+14-->[androidx.biometric:biometric:1.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/0c2a23752279cc424c5319a162f1d6b4/transformed/biometric-1.1.0/AndroidManifest.xml:27:22-71
+15    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+15-->[com.google.android.recaptcha:recaptcha:18.6.1] /home/saapo/.gradle/caches/9.3.1/transforms/1d8063cf5119835efbcef8a46e3b2d86/transformed/recaptcha-18.6.1/AndroidManifest.xml:9:5-98
+15-->[com.google.android.recaptcha:recaptcha:18.6.1] /home/saapo/.gradle/caches/9.3.1/transforms/1d8063cf5119835efbcef8a46e3b2d86/transformed/recaptcha-18.6.1/AndroidManifest.xml:9:22-95
+16
+17    <permission
+17-->[androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+18        android:name="com.aistudio.vozsegura.vxkrmq.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+18-->[androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+19        android:protectionLevel="signature" />
+19-->[androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+20
+21    <uses-permission android:name="com.aistudio.vozsegura.vxkrmq.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+21-->[androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+21-->[androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+22
+23    <application
+23-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:7:5-28:19
+24        android:allowBackup="true"
+24-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:8:9-35
+25        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+25-->[androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:28:18-86
+26        android:dataExtractionRules="@xml/data_extraction_rules"
+26-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:9:9-65
+27        android:extractNativeLibs="false"
+27-->INJECTED
+28        android:fullBackupContent="@xml/backup_rules"
+28-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:10:9-54
+29        android:icon="@mipmap/respeita_ai_icone"
+29-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:11:9-49
+30        android:label="@string/app_name"
+30-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:12:9-41
+31        android:roundIcon="@mipmap/respeita_ai_icone_round"
+31-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:13:9-60
+32        android:supportsRtl="true"
+32-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:14:9-35
+33        android:theme="@style/Theme.RespeitaAi" >
+33-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:15:9-48
+34        <activity
+34-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:16:9-27:20
+35            android:name="com.example.MainActivity"
+35-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:17:13-41
+36            android:exported="true"
+36-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:18:13-36
+37            android:label="@string/app_name"
+37-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:19:13-45
+38            android:theme="@style/Theme.RespeitaAi"
+38-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:20:13-52
+39            android:windowSoftInputMode="adjustResize" >
+39-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:21:13-55
+40            <intent-filter>
+40-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:22:13-26:29
+41                <action android:name="android.intent.action.MAIN" />
+41-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:23:17-69
+41-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:23:25-66
+42
+43                <category android:name="android.intent.category.LAUNCHER" />
+43-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:25:17-77
+43-->/home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:25:27-74
+44            </intent-filter>
+45        </activity>
+46        <activity
+46-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:26:9-43:20
+47            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+47-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:27:13-80
+48            android:excludeFromRecents="true"
+48-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:28:13-46
+49            android:exported="true"
+49-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:29:13-36
+50            android:launchMode="singleTask"
+50-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:30:13-44
+51            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+51-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:31:13-72
+52            <intent-filter>
+52-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:32:13-42:29
+53                <action android:name="android.intent.action.VIEW" />
+53-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:33:17-69
+53-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:33:25-66
+54
+55                <category android:name="android.intent.category.DEFAULT" />
+55-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:35:17-76
+55-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:35:27-73
+56                <category android:name="android.intent.category.BROWSABLE" />
+56-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:36:17-78
+56-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:36:27-75
+57
+58                <data
+58-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:38:17-41:51
+59                    android:host="firebase.auth"
+59-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:39:21-49
+60                    android:path="/"
+60-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:40:21-37
+61                    android:scheme="genericidp" />
+61-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:41:21-48
+62            </intent-filter>
+63        </activity>
+64        <activity
+64-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:44:9-61:20
+65            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+65-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:45:13-79
+66            android:excludeFromRecents="true"
+66-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:46:13-46
+67            android:exported="true"
+67-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:47:13-36
+68            android:launchMode="singleTask"
+68-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:48:13-44
+69            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+69-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:49:13-72
+70            <intent-filter>
+70-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:50:13-60:29
+71                <action android:name="android.intent.action.VIEW" />
+71-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:33:17-69
+71-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:33:25-66
+72
+73                <category android:name="android.intent.category.DEFAULT" />
+73-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:35:17-76
+73-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:35:27-73
+74                <category android:name="android.intent.category.BROWSABLE" />
+74-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:36:17-78
+74-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:36:27-75
+75
+76                <data
+76-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:38:17-41:51
+77                    android:host="firebase.auth"
+77-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:39:21-49
+78                    android:path="/"
+78-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:40:21-37
+79                    android:scheme="recaptcha" />
+79-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:41:21-48
+80            </intent-filter>
+81        </activity>
+82
+83        <service
+83-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:63:9-69:19
+84            android:name="com.google.firebase.components.ComponentDiscoveryService"
+84-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:64:13-84
+85            android:directBootAware="true"
+85-->[com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:32:13-43
+86            android:exported="false" >
+86-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:65:13-37
+87            <meta-data
+87-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:66:13-68:85
+88                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+88-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:67:17-109
+89                android:value="com.google.firebase.components.ComponentRegistrar" />
+89-->[com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:68:17-82
+90            <meta-data
+90-->[com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:17:13-19:85
+91                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+91-->[com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:18:17-122
+92                android:value="com.google.firebase.components.ComponentRegistrar" />
+92-->[com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:19:17-82
+93            <meta-data
+93-->[com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:20:13-22:85
+94                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+94-->[com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:21:17-111
+95                android:value="com.google.firebase.components.ComponentRegistrar" />
+95-->[com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:22:17-82
+96            <meta-data
+96-->[com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:35:13-37:85
+97                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+97-->[com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:36:17-109
+98                android:value="com.google.firebase.components.ComponentRegistrar" />
+98-->[com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:37:17-82
+99        </service>
+100        <service
+100-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:24:9-32:19
+101            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+101-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:25:13-94
+102            android:enabled="true"
+102-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:26:13-35
+103            android:exported="false" >
+103-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:27:13-37
+104            <meta-data
+104-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:29:13-31:104
+105                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+105-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:30:17-76
+106                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+106-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:31:17-101
+107        </service>
+108
+109        <activity
+109-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:34:9-41:20
+110            android:name="androidx.credentials.playservices.HiddenActivity"
+110-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:35:13-76
+111            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+111-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:36:13-87
+112            android:enabled="true"
+112-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:37:13-35
+113            android:exported="false"
+113-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:38:13-37
+114            android:fitsSystemWindows="true"
+114-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:39:13-45
+115            android:theme="@style/Theme.Hidden" >
+115-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:40:13-48
+116        </activity>
+117        <activity
+117-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:42:9-49:20
+118            android:name="androidx.credentials.playservices.IdentityCredentialApiHiddenActivity"
+118-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:43:13-97
+119            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+119-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:44:13-87
+120            android:enabled="true"
+120-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:45:13-35
+121            android:exported="false"
+121-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:46:13-37
+122            android:fitsSystemWindows="true"
+122-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:47:13-45
+123            android:theme="@style/Theme.Hidden" >
+123-->[androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:48:13-48
+124        </activity>
+125        <activity
+125-->[com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:23:9-27:75
+126            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+126-->[com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:24:13-93
+127            android:excludeFromRecents="true"
+127-->[com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:25:13-46
+128            android:exported="false"
+128-->[com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:26:13-37
+129            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+129-->[com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:27:13-72
+130        <!--
+131            Service handling Google Sign-In user revocation. For apps that do not integrate with
+132            Google Sign-In, this service will never be started.
+133        -->
+134        <service
+134-->[com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:33:9-37:51
+135            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+135-->[com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:34:13-89
+136            android:exported="true"
+136-->[com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:35:13-36
+137            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+137-->[com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:36:13-107
+138            android:visibleToInstantApps="true" />
+138-->[com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:37:13-48
+139
+140        <provider
+140-->[com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:23:9-28:39
+141            android:name="com.google.firebase.provider.FirebaseInitProvider"
+141-->[com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:24:13-77
+142            android:authorities="com.aistudio.vozsegura.vxkrmq.firebaseinitprovider"
+142-->[com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:25:13-72
+143            android:directBootAware="true"
+143-->[com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:26:13-43
+144            android:exported="false"
+144-->[com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:27:13-37
+145            android:initOrder="100" />
+145-->[com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:28:13-36
+146
+147        <activity
+147-->[com.google.android.gms:play-services-base:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/40fb06690a99ff1b068ca10613c1ba80/transformed/play-services-base-18.9.0/AndroidManifest.xml:20:9-22:45
+148            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+148-->[com.google.android.gms:play-services-base:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/40fb06690a99ff1b068ca10613c1ba80/transformed/play-services-base-18.9.0/AndroidManifest.xml:20:19-85
+149            android:exported="false"
+149-->[com.google.android.gms:play-services-base:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/40fb06690a99ff1b068ca10613c1ba80/transformed/play-services-base-18.9.0/AndroidManifest.xml:22:19-43
+150            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+150-->[com.google.android.gms:play-services-base:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/40fb06690a99ff1b068ca10613c1ba80/transformed/play-services-base-18.9.0/AndroidManifest.xml:21:19-78
+151
+152        <provider
+152-->[androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+153            android:name="androidx.startup.InitializationProvider"
+153-->[androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+154            android:authorities="com.aistudio.vozsegura.vxkrmq.androidx-startup"
+154-->[androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+155            android:exported="false" >
+155-->[androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+156            <meta-data
+156-->[androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+157                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+157-->[androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+158                android:value="androidx.startup" />
+158-->[androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+159            <meta-data
+159-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/42a9c05e34fe15d27a766772b9b5511a/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+160                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+160-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/42a9c05e34fe15d27a766772b9b5511a/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+161                android:value="androidx.startup" />
+161-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/42a9c05e34fe15d27a766772b9b5511a/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+162            <meta-data
+162-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+163                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+163-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+164                android:value="androidx.startup" />
+164-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+165        </provider>
+166
+167        <meta-data
+167-->[com.google.android.gms:play-services-basement:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/3cb1ced6bc50562e278849ab70c09272/transformed/play-services-basement-18.9.0/AndroidManifest.xml:21:9-23:69
+168            android:name="com.google.android.gms.version"
+168-->[com.google.android.gms:play-services-basement:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/3cb1ced6bc50562e278849ab70c09272/transformed/play-services-basement-18.9.0/AndroidManifest.xml:22:13-58
+169            android:value="@integer/google_play_services_version" />
+169-->[com.google.android.gms:play-services-basement:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/3cb1ced6bc50562e278849ab70c09272/transformed/play-services-basement-18.9.0/AndroidManifest.xml:23:13-66
+170
+171        <receiver
+171-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+172            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+172-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+173            android:directBootAware="false"
+173-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+174            android:enabled="true"
+174-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+175            android:exported="true"
+175-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+176            android:permission="android.permission.DUMP" >
+176-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+177            <intent-filter>
+177-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+178                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+178-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+178-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+179            </intent-filter>
+180            <intent-filter>
+180-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+181                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+181-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+181-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+182            </intent-filter>
+183            <intent-filter>
+183-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+184                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+184-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+184-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+185            </intent-filter>
+186            <intent-filter>
+186-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+187                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+187-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+187-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+188            </intent-filter>
+189        </receiver> <!-- The activities will be merged into the manifest of the hosting app. -->
+190        <activity
+190-->[com.google.android.play:core-common:2.0.3] /home/saapo/.gradle/caches/9.3.1/transforms/ae41b191ae603b061b0f6e21f21be660/transformed/core-common-2.0.3/AndroidManifest.xml:14:9-18:65
+191            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+191-->[com.google.android.play:core-common:2.0.3] /home/saapo/.gradle/caches/9.3.1/transforms/ae41b191ae603b061b0f6e21f21be660/transformed/core-common-2.0.3/AndroidManifest.xml:15:13-93
+192            android:exported="false"
+192-->[com.google.android.play:core-common:2.0.3] /home/saapo/.gradle/caches/9.3.1/transforms/ae41b191ae603b061b0f6e21f21be660/transformed/core-common-2.0.3/AndroidManifest.xml:16:13-37
+193            android:stateNotNeeded="true"
+193-->[com.google.android.play:core-common:2.0.3] /home/saapo/.gradle/caches/9.3.1/transforms/ae41b191ae603b061b0f6e21f21be660/transformed/core-common-2.0.3/AndroidManifest.xml:17:13-42
+194            android:theme="@style/Theme.PlayCore.Transparent" />
+194-->[com.google.android.play:core-common:2.0.3] /home/saapo/.gradle/caches/9.3.1/transforms/ae41b191ae603b061b0f6e21f21be660/transformed/core-common-2.0.3/AndroidManifest.xml:18:13-62
+195    </application>
+196
+197</manifest>

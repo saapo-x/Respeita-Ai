@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="respeita_ai_icone_background">#FFFFFF</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="anonymity_reminder">Lembrete: não escreva seu nome ou dados que identifiquem você no texto do relato.</string>
+    <string name="app_name">Respeita aí!</string>
+    <string name="app_tagline">Canal anônimo de denúncias escolares</string>
+    <string name="cd_back">Voltar</string>
+    <string name="cd_copy_code">Copiar código</string>
+    <string name="cd_hero_illustration">Ilustração de escudo protetor representando o canal seguro Respeita aí!</string>
+    <string name="cd_send_message">Enviar mensagem anônima</string>
+    <string name="change_school">Trocar escola</string>
+    <string name="change_school_confirm_body">Suas próximas denúncias serão enviadas para a nova escola vinculada. Seus protocolos anteriores continuarão salvos na aba Meus Protocolos.</string>
+    <string name="change_school_confirm_title">Trocar de instituição?</string>
+    <string name="copied_feedback">Código copiado</string>
+    <string name="copy_code">Copiar código</string>
+    <string name="default_web_client_id" translatable="false">880438060823-251m51g2a2fsifmidpnd9ot1e7ocfjsh.apps.googleusercontent.com</string>
+    <string name="empty_protocols_body">Quando você enviar um relato anônimo, o protocolo aparecerá aqui para acompanhamento.</string>
+    <string name="empty_protocols_title">Nenhuma denúncia registrada ainda</string>
+    <string name="empty_school_reports_body">Compartilhe o código de acesso com os estudantes ou ajuste os filtros selecionados.</string>
+    <string name="empty_school_reports_title">Nenhuma ocorrência encontrada</string>
+    <string name="error_generic_retry">Tentar novamente</string>
+    <string name="firestore_database_id" translatable="false">ai-studio-android-vozsegur-632320b8-b828-4625-916c-89ce27985d7e</string>
+    <string name="gcm_defaultSenderId" translatable="false">880438060823</string>
+    <string name="google_api_key" translatable="false">AIzaSyCD2LdkT9DfF_qFy92vkDJS94Vew9h5RQs</string>
+    <string name="google_app_id" translatable="false">1:880438060823:android:555a0973e1e755803ef952</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCD2LdkT9DfF_qFy92vkDJS94Vew9h5RQs</string>
+    <string name="google_storage_bucket" translatable="false">gen-lang-client-0209497649.firebasestorage.app</string>
+    <string name="privacy_guarantee_body">A conta Google protege o canal contra spam e permite acompanhar seus protocolos com segurança. Seu nome, e-mail e foto nunca são enviados à escola nem exibidos no painel.</string>
+    <string name="privacy_guarantee_title">Seu anonimato é protegido por padrão</string>
+    <string name="project_id" translatable="false">gen-lang-client-0209497649</string>
+    <string name="protocol_receipt_subtitle">Guarde este código para acompanhar as respostas e atualizações da equipe escolar.</string>
+    <string name="protocol_receipt_title">Denúncia registrada com sigilo</string>
+    <string name="role_hub_subtitle">Escolha seu perfil de acesso. Você poderá alternar a qualquer momento.</string>
+    <string name="role_hub_title">Como deseja usar o Respeita aí!?</string>
+    <string name="role_school_desc">Gerenciar ocorrências da instituição, responder anonimamente e gerar códigos</string>
+    <string name="role_school_title">Painel da Escola</string>
+    <string name="role_student_desc">Vincular escola por código, enviar relato anônimo e acompanhar protocolos</string>
+    <string name="role_student_title">Sou Aluno</string>
+    <string name="sign_in_google">Entrar com Google</string>
+    <string name="sign_out">Sair da conta</string>
+    <string name="student_code_hint">Ex.: ESC-8492</string>
+    <string name="student_code_label">Código da escola</string>
+    <string name="student_link_subtitle">Digite o código de acesso fornecido pela coordenação da sua escola (ex.: ESC-8492).</string>
+    <string name="student_link_title">Vincular sua escola</string>
+    <string name="submit_report">Enviar denúncia anônima</string>
+    <string name="switch_profile">Trocar perfil</string>
+    <string name="tab_my_protocols">Meus Protocolos</string>
+    <string name="tab_new_report">Nova Denúncia</string>
+    <string name="urgent_helpline_body">Este canal é assíncrono. Se houver risco físico imediato, procure um adulto de confiança na escola agora ou ligue para o Disque 100 ou CVV (188).</string>
+    <string name="urgent_helpline_title">Precisa de ajuda imediata?</string>
+    <string name="validate_code">Conectar à escola</string>
+    <style name="Theme.RespeitaAi" parent="android:Theme.DeviceDefault.NoActionBar"/>
+</resources>

@@ -1,0 +1,429 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global safety net: deny everything by default
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- GLOBAL HELPERS ---
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidCode(code, minLen) {
+      return code is string && code.size() >= minLen && code.size() <= 32 && code.matches('^[A-Z0-9\\-]+$');
+    }
+
+    function isValidPasswordHash(hash) {
+      return hash is string && hash.size() == 64 && hash.matches('^[a-f0-9]{64}$');
+    }
+
+    function isValidTimestamp(ts) {
+      return ts is timestamp && ts <= request.time;
+    }
+
+    function isSchoolAdmin(schoolId) {
+      return isSignedIn() &&
+        exists(/databases/$(database)/documents/schools/$(schoolId)/admins/$(request.auth.uid));
+    }
+
+    // --- VALIDATION BLUEPRINTS ---
+    function isValidSchoolCodeLookup(data) {
+      return data.keys().hasAll(['schoolId', 'schoolName', 'createdAt']) &&
+             data.keys().hasOnly(['schoolId', 'schoolName', 'createdAt']) &&
+             isValidId(data.schoolId) &&
+             data.schoolName is string && data.schoolName.size() >= 2 && data.schoolName.size() <= 120 &&
+             isValidTimestamp(data.createdAt);
+    }
+
+    function isValidPanelCodeLookup(data) {
+      return data.keys().hasAll(['schoolId', 'schoolName', 'ownerUid', 'createdAt']) &&
+             data.keys().hasOnly(['schoolId', 'schoolName', 'ownerUid', 'createdAt']) &&
+             isValidId(data.schoolId) &&
+             data.schoolName is string && data.schoolName.size() >= 2 && data.schoolName.size() <= 120 &&
+             data.ownerUid is string && data.ownerUid.size() >= 1 && data.ownerUid.size() <= 128 &&
+             isValidTimestamp(data.createdAt);
+    }
+
+    function isValidPanelPasswordLookup(data) {
+      return data.keys().hasAll(['schoolId', 'schoolName', 'ownerUid', 'createdAt']) &&
+             data.keys().hasOnly(['schoolId', 'schoolName', 'ownerUid', 'createdAt']) &&
+             isValidId(data.schoolId) &&
+             data.schoolName is string && data.schoolName.size() >= 2 && data.schoolName.size() <= 120 &&
+             data.ownerUid is string && data.ownerUid.size() >= 1 && data.ownerUid.size() <= 128 &&
+             isValidTimestamp(data.createdAt);
+    }
+
+    function isValidSchool(data) {
+      return data.keys().hasAll(['name', 'city', 'state', 'accessCode', 'panelCode', 'ownerUid', 'createdAt', 'updatedAt']) &&
+             data.keys().hasOnly(['name', 'city', 'state', 'accessCode', 'panelCode', 'panelPasswordHash', 'ownerUid', 'createdAt', 'updatedAt']) &&
+             data.name is string && data.name.size() >= 2 && data.name.size() <= 120 &&
+             data.city is string && data.city.size() >= 2 && data.city.size() <= 80 &&
+             data.state is string && data.state.size() >= 2 && data.state.size() <= 4 &&
+             isValidCode(data.accessCode, 4) &&
+             isValidCode(data.panelCode, 8) &&
+             (!('panelPasswordHash' in data) || isValidPasswordHash(data.panelPasswordHash)) &&
+             data.ownerUid is string && data.ownerUid.size() >= 1 && data.ownerUid.size() <= 128 &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidSchoolAdmin(data, schoolId, adminUid) {
+      return data.keys().hasAll(['uid', 'schoolId', 'schoolName', 'city', 'state', 'role', 'joinedAt']) &&
+             data.keys().hasOnly(['uid', 'schoolId', 'schoolName', 'city', 'state', 'role', 'panelCode', 'panelPasswordHash', 'joinedAt']) &&
+             data.uid == adminUid &&
+             data.schoolId == schoolId &&
+             data.schoolName is string && data.schoolName.size() >= 2 && data.schoolName.size() <= 120 &&
+             data.city is string && data.city.size() >= 2 && data.city.size() <= 80 &&
+             data.state is string && data.state.size() >= 2 && data.state.size() <= 4 &&
+             data.role in ['owner', 'staff'] &&
+             (!('panelCode' in data) || isValidCode(data.panelCode, 8)) &&
+             (!('panelPasswordHash' in data) || isValidPasswordHash(data.panelPasswordHash)) &&
+             (('panelCode' in data) || ('panelPasswordHash' in data)) &&
+             isValidTimestamp(data.joinedAt);
+    }
+
+    function isValidAdminSchoolMembership(data, uid, schoolId) {
+      return data.keys().hasAll(['uid', 'schoolId', 'schoolName', 'city', 'state', 'role', 'joinedAt']) &&
+             data.keys().hasOnly(['uid', 'schoolId', 'schoolName', 'city', 'state', 'role', 'joinedAt']) &&
+             data.uid == uid &&
+             data.schoolId == schoolId &&
+             data.schoolName is string && data.schoolName.size() >= 2 && data.schoolName.size() <= 120 &&
+             data.city is string && data.city.size() >= 2 && data.city.size() <= 80 &&
+             data.state is string && data.state.size() >= 2 && data.state.size() <= 4 &&
+             data.role in ['owner', 'staff'] &&
+             isValidTimestamp(data.joinedAt);
+    }
+
+    function isValidStudentLinkedSchool(data, uid, schoolId) {
+      return data.keys().hasAll(['uid', 'schoolId', 'schoolName', 'accessCode', 'linkedAt']) &&
+             data.keys().hasOnly(['uid', 'schoolId', 'schoolName', 'accessCode', 'linkedAt']) &&
+             data.uid == uid &&
+             data.schoolId == schoolId &&
+             data.schoolName is string && data.schoolName.size() >= 2 && data.schoolName.size() <= 120 &&
+             isValidCode(data.accessCode, 4) &&
+             isValidTimestamp(data.linkedAt);
+    }
+
+    function isValidUserReportRef(data, uid, reportId) {
+      return data.keys().hasAll(['uid', 'schoolId', 'reportId', 'protocolCode', 'createdAt']) &&
+             data.keys().hasOnly(['uid', 'schoolId', 'reportId', 'protocolCode', 'createdAt']) &&
+             data.uid == uid &&
+             isValidId(data.schoolId) &&
+             data.reportId == reportId &&
+             isValidCode(data.protocolCode, 6) &&
+             isValidTimestamp(data.createdAt);
+    }
+
+    function isValidReport(data, schoolId) {
+      return data.keys().hasAll([
+               'protocolCode', 'schoolId', 'schoolName', 'reporterUid',
+               'category', 'severity', 'location', 'incidentPeriod',
+               'description', 'status', 'createdAt', 'updatedAt'
+             ]) &&
+             data.keys().hasOnly([
+               'protocolCode', 'schoolId', 'schoolName', 'reporterUid',
+               'category', 'severity', 'location', 'incidentPeriod',
+               'description', 'status', 'lastMessageSenderRole', 'lastMessageAt',
+               'createdAt', 'updatedAt'
+             ]) &&
+             isValidCode(data.protocolCode, 6) &&
+             data.schoolId == schoolId &&
+             data.schoolName is string && data.schoolName.size() >= 2 && data.schoolName.size() <= 120 &&
+             data.reporterUid is string && data.reporterUid.size() >= 1 && data.reporterUid.size() <= 128 &&
+             data.category in ['fisico', 'verbal', 'cyberbullying', 'exclusao', 'ameaca'] &&
+             data.severity in ['baixa', 'media', 'urgente'] &&
+             data.location in ['sala_de_aula', 'patio', 'redes_sociais', 'transporte', 'outro'] &&
+             data.incidentPeriod is string && data.incidentPeriod.size() >= 2 && data.incidentPeriod.size() <= 60 &&
+             data.description is string && data.description.size() >= 20 && data.description.size() <= 2000 &&
+             data.status in ['recebida', 'em_analise', 'em_acompanhamento', 'resolvida'] &&
+             (!('lastMessageSenderRole' in data) || (data.lastMessageSenderRole is string && data.lastMessageSenderRole in ['aluno', 'escola'])) &&
+             (!('lastMessageAt' in data) || isValidTimestamp(data.lastMessageAt)) &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidMessage(data) {
+      return data.keys().hasAll(['senderRole', 'text', 'reporterUid', 'createdAt']) &&
+             data.keys().hasOnly(['senderRole', 'text', 'reporterUid', 'createdAt']) &&
+             data.senderRole in ['aluno', 'escola'] &&
+             data.text is string && data.text.size() >= 1 && data.text.size() <= 1000 &&
+             data.reporterUid is string && data.reporterUid.size() >= 1 && data.reporterUid.size() <= 128 &&
+             isValidTimestamp(data.createdAt);
+    }
+
+    // --- COLLECTION GROUP RULES (Student "Meus Protocolos") ---
+    match /{path=**}/reports/{reportId} {
+      allow list: if isSignedIn() && resource.data.reporterUid == request.auth.uid;
+    }
+
+    // --- LOOKUP INDEXES ---
+    match /schoolCodes/{studentCode} {
+      allow get: if isSignedIn() && isValidCode(studentCode, 4);
+      allow list: if false;
+      allow create: if isSignedIn() &&
+                       isValidCode(studentCode, 4) &&
+                       isValidSchoolCodeLookup(incoming()) &&
+                       !exists(/databases/$(database)/documents/schoolCodes/$(studentCode)) &&
+                       getAfter(/databases/$(database)/documents/schools/$(incoming().schoolId)).data.ownerUid == request.auth.uid &&
+                       getAfter(/databases/$(database)/documents/schools/$(incoming().schoolId)).data.accessCode == studentCode;
+      allow update: if false;
+      allow delete: if isSignedIn() &&
+                       isValidCode(studentCode, 4) &&
+                       get(/databases/$(database)/documents/schools/$(existing().schoolId)).data.ownerUid == request.auth.uid;
+    }
+
+    match /schoolPanelCodes/{panelCode} {
+      allow get: if isSignedIn() && isValidCode(panelCode, 8);
+      allow list: if false;
+      allow create: if isSignedIn() &&
+                       isValidCode(panelCode, 8) &&
+                       isValidPanelCodeLookup(incoming()) &&
+                       incoming().ownerUid == request.auth.uid &&
+                       !exists(/databases/$(database)/documents/schoolPanelCodes/$(panelCode)) &&
+                       getAfter(/databases/$(database)/documents/schools/$(incoming().schoolId)).data.ownerUid == request.auth.uid &&
+                       getAfter(/databases/$(database)/documents/schools/$(incoming().schoolId)).data.panelCode == panelCode;
+      allow update: if false;
+      allow delete: if isSignedIn() &&
+                       isValidCode(panelCode, 8) &&
+                       existing().ownerUid == request.auth.uid;
+    }
+
+    match /schoolPanelPasswords/{passwordHash} {
+      allow get: if isSignedIn() && isValidPasswordHash(passwordHash);
+      allow list: if false;
+      allow create: if isSignedIn() &&
+                       isValidPasswordHash(passwordHash) &&
+                       isValidPanelPasswordLookup(incoming()) &&
+                       !exists(/databases/$(database)/documents/schoolPanelPasswords/$(passwordHash)) &&
+                       isSchoolAdmin(incoming().schoolId) &&
+                       getAfter(/databases/$(database)/documents/schools/$(incoming().schoolId)).data.get('panelPasswordHash', '') == passwordHash;
+      allow update: if false;
+      allow delete: if isSignedIn() &&
+                       isValidPasswordHash(passwordHash) &&
+                       isSchoolAdmin(existing().schoolId) &&
+                       getAfter(/databases/$(database)/documents/schools/$(existing().schoolId)).data.get('panelPasswordHash', '') != passwordHash;
+    }
+
+    // --- USER ADMIN BOOKMARKS ---
+    match /users/{uid}/adminSchools/{schoolId} {
+      allow get, list: if isSignedIn() && isValidId(uid) && request.auth.uid == uid;
+      allow create: if isSignedIn() &&
+                       isValidId(uid) &&
+                       isValidId(schoolId) &&
+                       request.auth.uid == uid &&
+                       isValidAdminSchoolMembership(incoming(), uid, schoolId) &&
+                       existsAfter(/databases/$(database)/documents/schools/$(schoolId)/admins/$(uid));
+      allow update: if false;
+      allow delete: if isSignedIn() && isValidId(uid) && isValidId(schoolId) && request.auth.uid == uid;
+    }
+
+    // --- USER STUDENT LINKED SCHOOLS ---
+    match /users/{uid}/linkedSchools/{schoolId} {
+      allow get, list: if isSignedIn() && isValidId(uid) && request.auth.uid == uid;
+      allow create, update: if isSignedIn() &&
+                               isValidId(uid) &&
+                               isValidId(schoolId) &&
+                               request.auth.uid == uid &&
+                               isValidStudentLinkedSchool(incoming(), uid, schoolId) &&
+                               exists(/databases/$(database)/documents/schools/$(schoolId));
+      allow delete: if isSignedIn() && isValidId(uid) && isValidId(schoolId) && request.auth.uid == uid;
+    }
+
+    // --- USER REPORT REFERENCES ---
+    match /users/{uid}/myReports/{reportId} {
+      allow get, list: if isSignedIn() && isValidId(uid) && request.auth.uid == uid;
+      allow create: if isSignedIn() &&
+                       isValidId(uid) &&
+                       isValidId(reportId) &&
+                       request.auth.uid == uid &&
+                       isValidUserReportRef(incoming(), uid, reportId) &&
+                       existsAfter(/databases/$(database)/documents/schools/$(incoming().schoolId)/reports/$(reportId));
+      allow update, delete: if false;
+    }
+
+    // --- SCHOOL TENANTS ---
+    match /schools/{schoolId} {
+      allow get: if isSignedIn() && isValidId(schoolId) && isSchoolAdmin(schoolId);
+      allow list: if false;
+
+      allow create: if isSignedIn() &&
+                       isValidId(schoolId) &&
+                       isValidSchool(incoming()) &&
+                       incoming().ownerUid == request.auth.uid &&
+                       existsAfter(/databases/$(database)/documents/schools/$(schoolId)/admins/$(request.auth.uid)) &&
+                       existsAfter(/databases/$(database)/documents/schoolCodes/$(incoming().accessCode)) &&
+                       existsAfter(/databases/$(database)/documents/schoolPanelCodes/$(incoming().panelCode));
+
+      allow update: if isSignedIn() &&
+                       isValidId(schoolId) &&
+                       isValidSchool(incoming()) &&
+                       incoming().ownerUid == existing().ownerUid &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().name == existing().name &&
+                       incoming().city == existing().city &&
+                       incoming().state == existing().state &&
+                       (
+                         (
+                           existing().ownerUid == request.auth.uid &&
+                           incoming().diff(existing()).affectedKeys().hasOnly(['accessCode', 'updatedAt']) &&
+                           existsAfter(/databases/$(database)/documents/schoolCodes/$(incoming().accessCode))
+                         ) ||
+                         (
+                           existing().ownerUid == request.auth.uid &&
+                           incoming().diff(existing()).affectedKeys().hasOnly(['panelCode', 'updatedAt']) &&
+                           existsAfter(/databases/$(database)/documents/schoolPanelCodes/$(incoming().panelCode))
+                         ) ||
+                         (
+                           isSchoolAdmin(schoolId) &&
+                           incoming().accessCode == existing().accessCode &&
+                           incoming().panelCode == existing().panelCode &&
+                           incoming().diff(existing()).affectedKeys().hasOnly(['panelPasswordHash', 'updatedAt']) &&
+                           isValidPasswordHash(incoming().panelPasswordHash) &&
+                           existsAfter(/databases/$(database)/documents/schoolPanelPasswords/$(incoming().panelPasswordHash)) &&
+                           getAfter(/databases/$(database)/documents/schoolPanelPasswords/$(incoming().panelPasswordHash)).data.schoolId == schoolId
+                         )
+                       );
+
+      allow delete: if false;
+
+      // --- SCHOOL ADMINS ---
+      match /admins/{adminUid} {
+        allow get: if isSignedIn() &&
+                      isValidId(schoolId) &&
+                      isValidId(adminUid) &&
+                      (request.auth.uid == adminUid || isSchoolAdmin(schoolId));
+        allow list: if isSignedIn() && isValidId(schoolId) && isSchoolAdmin(schoolId);
+
+        allow create: if isSignedIn() &&
+                         isValidId(schoolId) &&
+                         isValidId(adminUid) &&
+                         request.auth.uid == adminUid &&
+                         isValidSchoolAdmin(incoming(), schoolId, adminUid) &&
+                         (
+                           (
+                             incoming().role == 'owner' &&
+                             ('panelCode' in incoming()) &&
+                             getAfter(/databases/$(database)/documents/schools/$(schoolId)).data.ownerUid == request.auth.uid &&
+                             incoming().panelCode == getAfter(/databases/$(database)/documents/schools/$(schoolId)).data.panelCode
+                           ) ||
+                           (
+                             incoming().role == 'staff' &&
+                             exists(/databases/$(database)/documents/schools/$(schoolId)) &&
+                             (
+                               (
+                                 ('panelCode' in incoming()) &&
+                                 incoming().panelCode == get(/databases/$(database)/documents/schools/$(schoolId)).data.panelCode
+                               ) ||
+                               (
+                                 ('panelPasswordHash' in incoming()) &&
+                                 ('panelPasswordHash' in get(/databases/$(database)/documents/schools/$(schoolId)).data) &&
+                                 incoming().panelPasswordHash == get(/databases/$(database)/documents/schools/$(schoolId)).data.panelPasswordHash
+                               )
+                             )
+                           )
+                         );
+
+        allow update, delete: if false;
+      }
+
+      // --- ANONYMOUS BULLYING REPORTS ---
+      match /reports/{reportId} {
+        allow get: if isSignedIn() &&
+                      isValidId(schoolId) &&
+                      isValidId(reportId) &&
+                      (existing().reporterUid == request.auth.uid || isSchoolAdmin(schoolId));
+        allow list: if isSignedIn() && isValidId(schoolId) && isSchoolAdmin(schoolId);
+
+        allow create: if isSignedIn() &&
+                         isValidId(schoolId) &&
+                         isValidId(reportId) &&
+                         isValidReport(incoming(), schoolId) &&
+                         incoming().reporterUid == request.auth.uid &&
+                         incoming().status == 'recebida' &&
+                         exists(/databases/$(database)/documents/schools/$(schoolId));
+
+        allow update: if isSignedIn() &&
+                         isValidId(schoolId) &&
+                         isValidId(reportId) &&
+                         isValidReport(incoming(), schoolId) &&
+                         incoming().protocolCode == existing().protocolCode &&
+                         incoming().schoolId == existing().schoolId &&
+                         incoming().schoolName == existing().schoolName &&
+                         incoming().reporterUid == existing().reporterUid &&
+                         incoming().category == existing().category &&
+                         incoming().severity == existing().severity &&
+                         incoming().location == existing().location &&
+                         incoming().incidentPeriod == existing().incidentPeriod &&
+                         incoming().description == existing().description &&
+                         incoming().createdAt == existing().createdAt &&
+                         (
+                           (
+                             isSchoolAdmin(schoolId) &&
+                             (
+                               incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt']) ||
+                               (
+                                 incoming().status == existing().status &&
+                                 incoming().diff(existing()).affectedKeys().hasOnly(['lastMessageAt', 'lastMessageSenderRole', 'updatedAt']) &&
+                                 incoming().lastMessageSenderRole == 'escola'
+                               )
+                             )
+                           ) ||
+                           (
+                             existing().reporterUid == request.auth.uid &&
+                             incoming().status == existing().status &&
+                             incoming().diff(existing()).affectedKeys().hasOnly(['lastMessageAt', 'lastMessageSenderRole', 'updatedAt']) &&
+                             incoming().lastMessageSenderRole == 'aluno'
+                           )
+                         );
+
+        allow delete: if false;
+
+        // --- IMMUTABLE ANONYMOUS MESSAGES ---
+        match /messages/{messageId} {
+          allow get, list: if isSignedIn() &&
+                            isValidId(schoolId) &&
+                            isValidId(reportId) &&
+                            (
+                              get(/databases/$(database)/documents/schools/$(schoolId)/reports/$(reportId)).data.reporterUid == request.auth.uid ||
+                              isSchoolAdmin(schoolId)
+                            );
+
+          allow create: if isSignedIn() &&
+                           isValidId(schoolId) &&
+                           isValidId(reportId) &&
+                           isValidId(messageId) &&
+                           isValidMessage(incoming()) &&
+                           incoming().reporterUid == get(/databases/$(database)/documents/schools/$(schoolId)/reports/$(reportId)).data.reporterUid &&
+                           (
+                             (
+                               incoming().senderRole == 'aluno' &&
+                               get(/databases/$(database)/documents/schools/$(schoolId)/reports/$(reportId)).data.reporterUid == request.auth.uid
+                             ) ||
+                             (
+                               incoming().senderRole == 'escola' &&
+                               isSchoolAdmin(schoolId)
+                             )
+                           );
+
+          allow update, delete: if false;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,699 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:2:1-30:12
+INJECTED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:2:1-30:12
+INJECTED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:2:1-30:12
+INJECTED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:2:1-30:12
+MERGED from [androidx.navigation:navigation-common:2.8.9] /home/saapo/.gradle/caches/9.3.1/transforms/9d96249243c7e102afb3320c5fbdc720/transformed/navigation-common-2.8.9/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.9] /home/saapo/.gradle/caches/9.3.1/transforms/1ccb9ad7d8bcc058d1fccdce05af47df/transformed/navigation-runtime-2.8.9/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.9] /home/saapo/.gradle/caches/9.3.1/transforms/ae226803c6ddcb6206c0a602e191589c/transformed/navigation-common-ktx-2.8.9/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.9] /home/saapo/.gradle/caches/9.3.1/transforms/c8c80e9d1e9487ce9d127197299ee3a4/transformed/navigation-runtime-ktx-2.8.9/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.9] /home/saapo/.gradle/caches/9.3.1/transforms/ee0fc790ea7b7ce6e7a34a255efda3bc/transformed/navigation-compose-2.8.9/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:17:1-72:12
+MERGED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:17:1-52:12
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/0cc3f2a5bf70563edf01c725e67a362a/transformed/googleid-1.1.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.credentials:credentials:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/69a92779961fb1074b6868c0a7e49c3e/transformed/credentials-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.biometric:biometric:1.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/0c2a23752279cc424c5319a162f1d6b4/transformed/biometric-1.1.0/AndroidManifest.xml:17:1-29:12
+MERGED from [com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:2:1-26:12
+MERGED from [com.google.android.gms:play-services-auth-blockstore:16.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/8d1bb768f45d4d150865f9030f2f0864/transformed/play-services-auth-blockstore-16.4.0/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-fido:21.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/24a45b1f349d2a6de2c579a07244e305/transformed/play-services-fido-21.0.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-identity-credentials:16.0.0-alpha02] /home/saapo/.gradle/caches/9.3.1/transforms/811c50eb9750beecbf16c0d1451f703e/transformed/play-services-identity-credentials-16.0.0-alpha02/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /home/saapo/.gradle/caches/9.3.1/transforms/964ee0056c9e791bd05369c39d0f2126/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /home/saapo/.gradle/caches/9.3.1/transforms/1d8063cf5119835efbcef8a46e3b2d86/transformed/recaptcha-18.6.1/AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.play:integrity:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/818f494b82639ae6c40a98b535e8b144/transformed/integrity-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/ca6aa38426b78edb62bd732ca1b48973/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:18.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/fb3919aaa8c3f4261b76be4a81fc3b5f/transformed/firebase-appcheck-interop-18.0.0/AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.firebase:firebase-database-collection:19.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/a010867e92177c2a7068f9249dd68bd0/transformed/firebase-database-collection-19.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.10] /home/saapo/.gradle/caches/9.3.1/transforms/e8bb5c7e0bca28d947a0084ce3e36b95/transformed/play-services-auth-base-18.0.10/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/40fb06690a99ff1b068ca10613c1ba80/transformed/play-services-base-18.9.0/AndroidManifest.xml:16:1-24:12
+MERGED from [androidx.compose.material3:material3-android:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/6720073389b54c8df1eb1cb0c24df549/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.0] /home/saapo/.gradle/caches/9.3.1/transforms/622eb38beb7214c05b7a1619f07cb18e/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] /home/saapo/.gradle/caches/9.3.1/transforms/b01bbd81380e83393ad806c27693ae8d/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] /home/saapo/.gradle/caches/9.3.1/transforms/412e18a668dbeb13672601097cf4bdcf/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/648e532d5e7cb67737ac04712b8f3211/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/3d9e12a4f0ccb24c972ed4502260accd/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/f1659420e0c8f90b615814a72f921057/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/3b0287f4ea8a6317010204fb0f04687f/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/29cd9beda8fe2d2e49149bd44ce3c67c/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/67686518fa62c6087129202cbab86a5b/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/f44095cc9cd3e8c89d78f795b6590fa2/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/e8c85cc05a7cbeb9d8894c22a53a7342/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/cfcb2fac554fd2bf8fffa143910383ae/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/31310a4583375e95ac927f519076c2ac/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/4883aeaf7d5f37dfc357d21d8ca99587/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/26fc7f034bdeb310da9db6b6b9d8f600/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/8a7db9ff52c725420f0154a238ed0780/transformed/core-ktx-1.18.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.browser:browser:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/ad1990e3619f8b5e39003bf6cb00b62d/transformed/browser-1.4.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat:1.2.0] /home/saapo/.gradle/caches/9.3.1/transforms/588bd415bd19763ff8cbcd9174b3078e/transformed/appcompat-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.autofill:autofill:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/8530b6d6f57bd99f7f4158a10cdfa934/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /home/saapo/.gradle/caches/9.3.1/transforms/517bd21f12270cd8d16f4af0546bd529/transformed/appcompat-resources-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/b0c3674e5ea6046b81b3776675b3b186/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/1f22bafc29c39bf168efeca081891c8d/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/3bd5d6adfe77732c6f485541c8c100ab/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/edd0a3ec9e448d01f8f21604585264e2/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/ee46428a74b37daa3ca84be9b41a5abc/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/29fcb50d9fe099e3511ee6e9b58d125b/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/saapo/.gradle/caches/9.3.1/transforms/0ea62b2a68bb9e4cb77a1bc654e1f3ba/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/saapo/.gradle/caches/9.3.1/transforms/89cac1319d45428a54b5d523cfb2cc36/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/saapo/.gradle/caches/9.3.1/transforms/3c3df4b732b705fdf7638ad868be85e4/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/42a9c05e34fe15d27a766772b9b5511a/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/af2a9740b268192e75b5c60524d6bbfb/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/b9df0036eb39b624d5e08662341d1253/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/5a4cdcf6d86f93fe699833b7007df1e9/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/5b9d2532a02ad7f83eb8d502ce90c715/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/0976e49ac24815f3befb107408bbd71b/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/32c539c4c1307b9d3c21b1cf419c6d55/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/aa638d52111720ac4fe6a9e04f7fa082/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/630a197af82041666a5c776843e7a281/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/76add19abde2169b80da0c1ea1a0fea9/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/ad42c9117b1b6a1baba7717a6d9ad988/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/5e1242835a6e6fabb5f3f7069ec4e6c0/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/fdc3b97d61cd2c16265721c19f9aed32/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/3cb3d36251ede893a98aaaba61066e50/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /home/saapo/.gradle/caches/9.3.1/transforms/f10f0fb8d72cc9387de77b5ba7855719/transformed/datastore-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /home/saapo/.gradle/caches/9.3.1/transforms/509fc54eaa0a5b85df76b4e64f04e65e/transformed/datastore-preferences-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.7] /home/saapo/.gradle/caches/9.3.1/transforms/eec1543fc83b5b52ae8bf8fc611ec918/transformed/datastore-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /home/saapo/.gradle/caches/9.3.1/transforms/13c1df8f27c773176bd47470913de6ca/transformed/datastore-preferences-release/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/0b0b930a2f95ab35b7a3b5959fde8b2a/transformed/play-services-tasks-18.4.0/AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/3cb1ced6bc50562e278849ab70c09272/transformed/play-services-basement-18.9.0/AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.5.7] /home/saapo/.gradle/caches/9.3.1/transforms/9f3e46c08de2d58587b4e8536ff88394/transformed/fragment-1.5.7/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.10.1] /home/saapo/.gradle/caches/9.3.1/transforms/2120922a3aeb177769cdc3325474be9c/transformed/activity-1.10.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.10.1] /home/saapo/.gradle/caches/9.3.1/transforms/a1acbed0ec777520cb6c0c0030019ae1/transformed/activity-ktx-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.10.1] /home/saapo/.gradle/caches/9.3.1/transforms/b4b32f745554626ffac17da631f16502/transformed/activity-compose-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-components:20.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/94079d43d762ff46454415cc6ee46143/transformed/firebase-components-20.0.0/AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/be8d9989485cfdb9e6ea7b180ad2880d/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/saapo/.gradle/caches/9.3.1/transforms/233a2d5d74d98d6e19aabb02f8d5be28/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/a2cf514bfc5dffb73027691e57117f06/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/3bc236548f45b7f6581b147ad3b1bedb/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /home/saapo/.gradle/caches/9.3.1/transforms/e93f9ed49150c8de31c4125bc0fd62bc/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/3d8102b03ad1e5f331872e0b624ac92a/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/2e61ecb9b692697f2053c19a1f420d81/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/saapo/.gradle/caches/9.3.1/transforms/21feaae4bf01bdb978c82b4beb1ebeb4/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/89da7703aebd39ca3d7c7a887ce3cbee/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:protolite-well-known-types:19.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d8e015877b3ad6653e2b35284df67c76/transformed/protolite-well-known-types-19.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.grpc:grpc-android:1.84.0] /home/saapo/.gradle/caches/9.3.1/transforms/5960e73f42943d00634c5751026aa088/transformed/grpc-android-1.84.0/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.play:core-common:2.0.3] /home/saapo/.gradle/caches/9.3.1/transforms/ae41b191ae603b061b0f6e21f21be660/transformed/core-common-2.0.3/AndroidManifest.xml:2:1-21:12
+	package
+		INJECTED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:5:5-67
+MERGED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:22:5-67
+MERGED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:22:5-67
+MERGED from [com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:11:5-67
+MERGED from [com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:11:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /home/saapo/.gradle/caches/9.3.1/transforms/1d8063cf5119835efbcef8a46e3b2d86/transformed/recaptcha-18.6.1/AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /home/saapo/.gradle/caches/9.3.1/transforms/1d8063cf5119835efbcef8a46e3b2d86/transformed/recaptcha-18.6.1/AndroidManifest.xml:7:5-67
+	android:name
+		ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:5:22-64
+application
+ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:7:5-28:19
+INJECTED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:7:5-28:19
+MERGED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:25:5-70:19
+MERGED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:25:5-70:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:23:5-50:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:23:5-50:19
+MERGED from [com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.android.gms:play-services-auth-blockstore:16.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/8d1bb768f45d4d150865f9030f2f0864/transformed/play-services-auth-blockstore-16.4.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-auth-blockstore:16.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/8d1bb768f45d4d150865f9030f2f0864/transformed/play-services-auth-blockstore-16.4.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-fido:21.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/24a45b1f349d2a6de2c579a07244e305/transformed/play-services-fido-21.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:21.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/24a45b1f349d2a6de2c579a07244e305/transformed/play-services-fido-21.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.play:integrity:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/818f494b82639ae6c40a98b535e8b144/transformed/integrity-1.3.0/AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.play:integrity:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/818f494b82639ae6c40a98b535e8b144/transformed/integrity-1.3.0/AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/ca6aa38426b78edb62bd732ca1b48973/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/ca6aa38426b78edb62bd732ca1b48973/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-appcheck-interop:18.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/fb3919aaa8c3f4261b76be4a81fc3b5f/transformed/firebase-appcheck-interop-18.0.0/AndroidManifest.xml:21:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:18.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/fb3919aaa8c3f4261b76be4a81fc3b5f/transformed/firebase-appcheck-interop-18.0.0/AndroidManifest.xml:21:5-20
+MERGED from [com.google.android.gms:play-services-base:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/40fb06690a99ff1b068ca10613c1ba80/transformed/play-services-base-18.9.0/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/40fb06690a99ff1b068ca10613c1ba80/transformed/play-services-base-18.9.0/AndroidManifest.xml:19:5-23:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/42a9c05e34fe15d27a766772b9b5511a/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/42a9c05e34fe15d27a766772b9b5511a/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/0b0b930a2f95ab35b7a3b5959fde8b2a/transformed/play-services-tasks-18.4.0/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/0b0b930a2f95ab35b7a3b5959fde8b2a/transformed/play-services-tasks-18.4.0/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/3cb1ced6bc50562e278849ab70c09272/transformed/play-services-basement-18.9.0/AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/3cb1ced6bc50562e278849ab70c09272/transformed/play-services-basement-18.9.0/AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/3bc236548f45b7f6581b147ad3b1bedb/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/3bc236548f45b7f6581b147ad3b1bedb/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/3d8102b03ad1e5f331872e0b624ac92a/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/3d8102b03ad1e5f331872e0b624ac92a/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [com.google.android.play:core-common:2.0.3] /home/saapo/.gradle/caches/9.3.1/transforms/ae41b191ae603b061b0f6e21f21be660/transformed/core-common-2.0.3/AndroidManifest.xml:11:5-19:19
+MERGED from [com.google.android.play:core-common:2.0.3] /home/saapo/.gradle/caches/9.3.1/transforms/ae41b191ae603b061b0f6e21f21be660/transformed/core-common-2.0.3/AndroidManifest.xml:11:5-19:19
+	android:extractNativeLibs
+		INJECTED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:14:9-35
+	android:label
+		ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:12:9-41
+	android:fullBackupContent
+		ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:10:9-54
+	android:roundIcon
+		ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:13:9-60
+	android:icon
+		ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:11:9-49
+	android:allowBackup
+		ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:8:9-35
+	android:theme
+		ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:15:9-48
+	android:dataExtractionRules
+		ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:9:9-65
+activity#com.example.MainActivity
+ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:16:9-27:20
+	android:label
+		ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:19:13-45
+	android:windowSoftInputMode
+		ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:21:13-55
+	android:exported
+		ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:18:13-36
+	android:theme
+		ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:20:13-52
+	android:name
+		ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:17:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:22:13-26:29
+action#android.intent.action.MAIN
+ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:23:17-69
+	android:name
+		ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:23:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:25:17-77
+	android:name
+		ADDED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml:25:27-74
+uses-sdk
+INJECTED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml
+INJECTED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml
+MERGED from [androidx.navigation:navigation-common:2.8.9] /home/saapo/.gradle/caches/9.3.1/transforms/9d96249243c7e102afb3320c5fbdc720/transformed/navigation-common-2.8.9/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.9] /home/saapo/.gradle/caches/9.3.1/transforms/9d96249243c7e102afb3320c5fbdc720/transformed/navigation-common-2.8.9/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.9] /home/saapo/.gradle/caches/9.3.1/transforms/1ccb9ad7d8bcc058d1fccdce05af47df/transformed/navigation-runtime-2.8.9/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.9] /home/saapo/.gradle/caches/9.3.1/transforms/1ccb9ad7d8bcc058d1fccdce05af47df/transformed/navigation-runtime-2.8.9/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.9] /home/saapo/.gradle/caches/9.3.1/transforms/ae226803c6ddcb6206c0a602e191589c/transformed/navigation-common-ktx-2.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.9] /home/saapo/.gradle/caches/9.3.1/transforms/ae226803c6ddcb6206c0a602e191589c/transformed/navigation-common-ktx-2.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.9] /home/saapo/.gradle/caches/9.3.1/transforms/c8c80e9d1e9487ce9d127197299ee3a4/transformed/navigation-runtime-ktx-2.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.9] /home/saapo/.gradle/caches/9.3.1/transforms/c8c80e9d1e9487ce9d127197299ee3a4/transformed/navigation-runtime-ktx-2.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.9] /home/saapo/.gradle/caches/9.3.1/transforms/ee0fc790ea7b7ce6e7a34a255efda3bc/transformed/navigation-compose-2.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.9] /home/saapo/.gradle/caches/9.3.1/transforms/ee0fc790ea7b7ce6e7a34a255efda3bc/transformed/navigation-compose-2.8.9/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/0cc3f2a5bf70563edf01c725e67a362a/transformed/googleid-1.1.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/0cc3f2a5bf70563edf01c725e67a362a/transformed/googleid-1.1.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/69a92779961fb1074b6868c0a7e49c3e/transformed/credentials-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/69a92779961fb1074b6868c0a7e49c3e/transformed/credentials-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.biometric:biometric:1.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/0c2a23752279cc424c5319a162f1d6b4/transformed/biometric-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.biometric:biometric:1.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/0c2a23752279cc424c5319a162f1d6b4/transformed/biometric-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.gms:play-services-auth-blockstore:16.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/8d1bb768f45d4d150865f9030f2f0864/transformed/play-services-auth-blockstore-16.4.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-blockstore:16.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/8d1bb768f45d4d150865f9030f2f0864/transformed/play-services-auth-blockstore-16.4.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:21.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/24a45b1f349d2a6de2c579a07244e305/transformed/play-services-fido-21.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:21.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/24a45b1f349d2a6de2c579a07244e305/transformed/play-services-fido-21.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-identity-credentials:16.0.0-alpha02] /home/saapo/.gradle/caches/9.3.1/transforms/811c50eb9750beecbf16c0d1451f703e/transformed/play-services-identity-credentials-16.0.0-alpha02/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-identity-credentials:16.0.0-alpha02] /home/saapo/.gradle/caches/9.3.1/transforms/811c50eb9750beecbf16c0d1451f703e/transformed/play-services-identity-credentials-16.0.0-alpha02/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /home/saapo/.gradle/caches/9.3.1/transforms/964ee0056c9e791bd05369c39d0f2126/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /home/saapo/.gradle/caches/9.3.1/transforms/964ee0056c9e791bd05369c39d0f2126/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /home/saapo/.gradle/caches/9.3.1/transforms/1d8063cf5119835efbcef8a46e3b2d86/transformed/recaptcha-18.6.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /home/saapo/.gradle/caches/9.3.1/transforms/1d8063cf5119835efbcef8a46e3b2d86/transformed/recaptcha-18.6.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/818f494b82639ae6c40a98b535e8b144/transformed/integrity-1.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/818f494b82639ae6c40a98b535e8b144/transformed/integrity-1.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/ca6aa38426b78edb62bd732ca1b48973/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/ca6aa38426b78edb62bd732ca1b48973/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:18.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/fb3919aaa8c3f4261b76be4a81fc3b5f/transformed/firebase-appcheck-interop-18.0.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:18.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/fb3919aaa8c3f4261b76be4a81fc3b5f/transformed/firebase-appcheck-interop-18.0.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-database-collection:19.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/a010867e92177c2a7068f9249dd68bd0/transformed/firebase-database-collection-19.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-database-collection:19.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/a010867e92177c2a7068f9249dd68bd0/transformed/firebase-database-collection-19.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.10] /home/saapo/.gradle/caches/9.3.1/transforms/e8bb5c7e0bca28d947a0084ce3e36b95/transformed/play-services-auth-base-18.0.10/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.10] /home/saapo/.gradle/caches/9.3.1/transforms/e8bb5c7e0bca28d947a0084ce3e36b95/transformed/play-services-auth-base-18.0.10/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/40fb06690a99ff1b068ca10613c1ba80/transformed/play-services-base-18.9.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/40fb06690a99ff1b068ca10613c1ba80/transformed/play-services-base-18.9.0/AndroidManifest.xml:18:5-43
+MERGED from [androidx.compose.material3:material3-android:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/6720073389b54c8df1eb1cb0c24df549/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/6720073389b54c8df1eb1cb0c24df549/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.0] /home/saapo/.gradle/caches/9.3.1/transforms/622eb38beb7214c05b7a1619f07cb18e/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.0] /home/saapo/.gradle/caches/9.3.1/transforms/622eb38beb7214c05b7a1619f07cb18e/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] /home/saapo/.gradle/caches/9.3.1/transforms/b01bbd81380e83393ad806c27693ae8d/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] /home/saapo/.gradle/caches/9.3.1/transforms/b01bbd81380e83393ad806c27693ae8d/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] /home/saapo/.gradle/caches/9.3.1/transforms/412e18a668dbeb13672601097cf4bdcf/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] /home/saapo/.gradle/caches/9.3.1/transforms/412e18a668dbeb13672601097cf4bdcf/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/648e532d5e7cb67737ac04712b8f3211/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/648e532d5e7cb67737ac04712b8f3211/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/3d9e12a4f0ccb24c972ed4502260accd/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/3d9e12a4f0ccb24c972ed4502260accd/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/f1659420e0c8f90b615814a72f921057/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/f1659420e0c8f90b615814a72f921057/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/3b0287f4ea8a6317010204fb0f04687f/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/3b0287f4ea8a6317010204fb0f04687f/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/29cd9beda8fe2d2e49149bd44ce3c67c/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/29cd9beda8fe2d2e49149bd44ce3c67c/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/67686518fa62c6087129202cbab86a5b/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/67686518fa62c6087129202cbab86a5b/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/f44095cc9cd3e8c89d78f795b6590fa2/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/f44095cc9cd3e8c89d78f795b6590fa2/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/e8c85cc05a7cbeb9d8894c22a53a7342/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/e8c85cc05a7cbeb9d8894c22a53a7342/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/cfcb2fac554fd2bf8fffa143910383ae/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/cfcb2fac554fd2bf8fffa143910383ae/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/31310a4583375e95ac927f519076c2ac/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/31310a4583375e95ac927f519076c2ac/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/4883aeaf7d5f37dfc357d21d8ca99587/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/4883aeaf7d5f37dfc357d21d8ca99587/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/26fc7f034bdeb310da9db6b6b9d8f600/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/26fc7f034bdeb310da9db6b6b9d8f600/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/8a7db9ff52c725420f0154a238ed0780/transformed/core-ktx-1.18.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/8a7db9ff52c725420f0154a238ed0780/transformed/core-ktx-1.18.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.browser:browser:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/ad1990e3619f8b5e39003bf6cb00b62d/transformed/browser-1.4.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/ad1990e3619f8b5e39003bf6cb00b62d/transformed/browser-1.4.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.2.0] /home/saapo/.gradle/caches/9.3.1/transforms/588bd415bd19763ff8cbcd9174b3078e/transformed/appcompat-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.2.0] /home/saapo/.gradle/caches/9.3.1/transforms/588bd415bd19763ff8cbcd9174b3078e/transformed/appcompat-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/8530b6d6f57bd99f7f4158a10cdfa934/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/8530b6d6f57bd99f7f4158a10cdfa934/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /home/saapo/.gradle/caches/9.3.1/transforms/517bd21f12270cd8d16f4af0546bd529/transformed/appcompat-resources-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /home/saapo/.gradle/caches/9.3.1/transforms/517bd21f12270cd8d16f4af0546bd529/transformed/appcompat-resources-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/b0c3674e5ea6046b81b3776675b3b186/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/b0c3674e5ea6046b81b3776675b3b186/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/1f22bafc29c39bf168efeca081891c8d/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/1f22bafc29c39bf168efeca081891c8d/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/3bd5d6adfe77732c6f485541c8c100ab/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/3bd5d6adfe77732c6f485541c8c100ab/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/edd0a3ec9e448d01f8f21604585264e2/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/edd0a3ec9e448d01f8f21604585264e2/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/ee46428a74b37daa3ca84be9b41a5abc/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/ee46428a74b37daa3ca84be9b41a5abc/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/29fcb50d9fe099e3511ee6e9b58d125b/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/29fcb50d9fe099e3511ee6e9b58d125b/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/saapo/.gradle/caches/9.3.1/transforms/0ea62b2a68bb9e4cb77a1bc654e1f3ba/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/saapo/.gradle/caches/9.3.1/transforms/0ea62b2a68bb9e4cb77a1bc654e1f3ba/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/saapo/.gradle/caches/9.3.1/transforms/89cac1319d45428a54b5d523cfb2cc36/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/saapo/.gradle/caches/9.3.1/transforms/89cac1319d45428a54b5d523cfb2cc36/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/saapo/.gradle/caches/9.3.1/transforms/3c3df4b732b705fdf7638ad868be85e4/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/saapo/.gradle/caches/9.3.1/transforms/3c3df4b732b705fdf7638ad868be85e4/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/42a9c05e34fe15d27a766772b9b5511a/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/42a9c05e34fe15d27a766772b9b5511a/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/af2a9740b268192e75b5c60524d6bbfb/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/af2a9740b268192e75b5c60524d6bbfb/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/b9df0036eb39b624d5e08662341d1253/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/b9df0036eb39b624d5e08662341d1253/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/5a4cdcf6d86f93fe699833b7007df1e9/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/5a4cdcf6d86f93fe699833b7007df1e9/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/5b9d2532a02ad7f83eb8d502ce90c715/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/5b9d2532a02ad7f83eb8d502ce90c715/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/0976e49ac24815f3befb107408bbd71b/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/0976e49ac24815f3befb107408bbd71b/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/32c539c4c1307b9d3c21b1cf419c6d55/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/32c539c4c1307b9d3c21b1cf419c6d55/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/aa638d52111720ac4fe6a9e04f7fa082/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/aa638d52111720ac4fe6a9e04f7fa082/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/630a197af82041666a5c776843e7a281/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/630a197af82041666a5c776843e7a281/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/76add19abde2169b80da0c1ea1a0fea9/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/76add19abde2169b80da0c1ea1a0fea9/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/ad42c9117b1b6a1baba7717a6d9ad988/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/ad42c9117b1b6a1baba7717a6d9ad988/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/5e1242835a6e6fabb5f3f7069ec4e6c0/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/5e1242835a6e6fabb5f3f7069ec4e6c0/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/fdc3b97d61cd2c16265721c19f9aed32/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/fdc3b97d61cd2c16265721c19f9aed32/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/3cb3d36251ede893a98aaaba61066e50/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.2] /home/saapo/.gradle/caches/9.3.1/transforms/3cb3d36251ede893a98aaaba61066e50/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /home/saapo/.gradle/caches/9.3.1/transforms/f10f0fb8d72cc9387de77b5ba7855719/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /home/saapo/.gradle/caches/9.3.1/transforms/f10f0fb8d72cc9387de77b5ba7855719/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /home/saapo/.gradle/caches/9.3.1/transforms/509fc54eaa0a5b85df76b4e64f04e65e/transformed/datastore-preferences-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /home/saapo/.gradle/caches/9.3.1/transforms/509fc54eaa0a5b85df76b4e64f04e65e/transformed/datastore-preferences-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] /home/saapo/.gradle/caches/9.3.1/transforms/eec1543fc83b5b52ae8bf8fc611ec918/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] /home/saapo/.gradle/caches/9.3.1/transforms/eec1543fc83b5b52ae8bf8fc611ec918/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /home/saapo/.gradle/caches/9.3.1/transforms/13c1df8f27c773176bd47470913de6ca/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /home/saapo/.gradle/caches/9.3.1/transforms/13c1df8f27c773176bd47470913de6ca/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/0b0b930a2f95ab35b7a3b5959fde8b2a/transformed/play-services-tasks-18.4.0/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/0b0b930a2f95ab35b7a3b5959fde8b2a/transformed/play-services-tasks-18.4.0/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/3cb1ced6bc50562e278849ab70c09272/transformed/play-services-basement-18.9.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/3cb1ced6bc50562e278849ab70c09272/transformed/play-services-basement-18.9.0/AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.5.7] /home/saapo/.gradle/caches/9.3.1/transforms/9f3e46c08de2d58587b4e8536ff88394/transformed/fragment-1.5.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.7] /home/saapo/.gradle/caches/9.3.1/transforms/9f3e46c08de2d58587b4e8536ff88394/transformed/fragment-1.5.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.10.1] /home/saapo/.gradle/caches/9.3.1/transforms/2120922a3aeb177769cdc3325474be9c/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.10.1] /home/saapo/.gradle/caches/9.3.1/transforms/2120922a3aeb177769cdc3325474be9c/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /home/saapo/.gradle/caches/9.3.1/transforms/a1acbed0ec777520cb6c0c0030019ae1/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /home/saapo/.gradle/caches/9.3.1/transforms/a1acbed0ec777520cb6c0c0030019ae1/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] /home/saapo/.gradle/caches/9.3.1/transforms/b4b32f745554626ffac17da631f16502/transformed/activity-compose-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] /home/saapo/.gradle/caches/9.3.1/transforms/b4b32f745554626ffac17da631f16502/transformed/activity-compose-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-components:20.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/94079d43d762ff46454415cc6ee46143/transformed/firebase-components-20.0.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:20.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/94079d43d762ff46454415cc6ee46143/transformed/firebase-components-20.0.0/AndroidManifest.xml:18:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/be8d9989485cfdb9e6ea7b180ad2880d/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/be8d9989485cfdb9e6ea7b180ad2880d/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/saapo/.gradle/caches/9.3.1/transforms/233a2d5d74d98d6e19aabb02f8d5be28/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/saapo/.gradle/caches/9.3.1/transforms/233a2d5d74d98d6e19aabb02f8d5be28/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/a2cf514bfc5dffb73027691e57117f06/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/a2cf514bfc5dffb73027691e57117f06/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/3bc236548f45b7f6581b147ad3b1bedb/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/3bc236548f45b7f6581b147ad3b1bedb/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /home/saapo/.gradle/caches/9.3.1/transforms/e93f9ed49150c8de31c4125bc0fd62bc/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /home/saapo/.gradle/caches/9.3.1/transforms/e93f9ed49150c8de31c4125bc0fd62bc/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/3d8102b03ad1e5f331872e0b624ac92a/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/3d8102b03ad1e5f331872e0b624ac92a/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/2e61ecb9b692697f2053c19a1f420d81/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/2e61ecb9b692697f2053c19a1f420d81/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/saapo/.gradle/caches/9.3.1/transforms/21feaae4bf01bdb978c82b4beb1ebeb4/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/saapo/.gradle/caches/9.3.1/transforms/21feaae4bf01bdb978c82b4beb1ebeb4/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/89da7703aebd39ca3d7c7a887ce3cbee/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/89da7703aebd39ca3d7c7a887ce3cbee/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:protolite-well-known-types:19.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d8e015877b3ad6653e2b35284df67c76/transformed/protolite-well-known-types-19.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:protolite-well-known-types:19.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d8e015877b3ad6653e2b35284df67c76/transformed/protolite-well-known-types-19.0.0/AndroidManifest.xml:5:5-44
+MERGED from [io.grpc:grpc-android:1.84.0] /home/saapo/.gradle/caches/9.3.1/transforms/5960e73f42943d00634c5751026aa088/transformed/grpc-android-1.84.0/AndroidManifest.xml:5:5-44
+MERGED from [io.grpc:grpc-android:1.84.0] /home/saapo/.gradle/caches/9.3.1/transforms/5960e73f42943d00634c5751026aa088/transformed/grpc-android-1.84.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:core-common:2.0.3] /home/saapo/.gradle/caches/9.3.1/transforms/ae41b191ae603b061b0f6e21f21be660/transformed/core-common-2.0.3/AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:core-common:2.0.3] /home/saapo/.gradle/caches/9.3.1/transforms/ae41b191ae603b061b0f6e21f21be660/transformed/core-common-2.0.3/AndroidManifest.xml:7:5-9:41
+	android:targetSdkVersion
+		INJECTED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/saapo/APP VOZ SEGURA/voz-segura/app/src/main/AndroidManifest.xml
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:10:5-79
+MERGED from [com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:10:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /home/saapo/.gradle/caches/9.3.1/transforms/1d8063cf5119835efbcef8a46e3b2d86/transformed/recaptcha-18.6.1/AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /home/saapo/.gradle/caches/9.3.1/transforms/1d8063cf5119835efbcef8a46e3b2d86/transformed/recaptcha-18.6.1/AndroidManifest.xml:8:5-79
+MERGED from [io.grpc:grpc-android:1.84.0] /home/saapo/.gradle/caches/9.3.1/transforms/5960e73f42943d00634c5751026aa088/transformed/grpc-android-1.84.0/AndroidManifest.xml:7:5-79
+MERGED from [io.grpc:grpc-android:1.84.0] /home/saapo/.gradle/caches/9.3.1/transforms/5960e73f42943d00634c5751026aa088/transformed/grpc-android-1.84.0/AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:23:22-76
+activity#com.google.firebase.auth.internal.GenericIdpActivity
+ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:26:9-43:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:28:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:30:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:29:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:31:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:27:13-80
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:genericidp
+ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:32:13-42:29
+action#android.intent.action.VIEW
+ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:33:17-69
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:33:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:35:17-76
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:35:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:36:17-78
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:36:27-75
+data
+ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:38:17-41:51
+	android:path
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:40:21-37
+	android:host
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:39:21-49
+	android:scheme
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:41:21-48
+activity#com.google.firebase.auth.internal.RecaptchaActivity
+ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:44:9-61:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:46:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:48:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:47:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:49:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:45:13-79
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:recaptcha
+ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:50:13-60:29
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:63:9-69:19
+MERGED from [com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:30:9-38:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:65:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:64:13-84
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:66:13-68:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:68:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:25.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/581b60272a2d9b5dd78f805c42311bc9/transformed/firebase-auth-25.0.0/AndroidManifest.xml:67:17-109
+service#androidx.credentials.playservices.CredentialProviderMetadataHolder
+ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:24:9-32:19
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:26:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:28:13-60
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:25:13-94
+meta-data#androidx.credentials.CREDENTIAL_PROVIDER_KEY
+ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:29:13-31:104
+	android:value
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:31:17-101
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:30:17-76
+activity#androidx.credentials.playservices.HiddenActivity
+ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:34:9-41:20
+	android:fitsSystemWindows
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:39:13-45
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:38:13-37
+	android:configChanges
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:36:13-87
+	android:theme
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:40:13-48
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:35:13-76
+activity#androidx.credentials.playservices.IdentityCredentialApiHiddenActivity
+ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:42:9-49:20
+	android:fitsSystemWindows
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:47:13-45
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:45:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:46:13-37
+	android:configChanges
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:44:13-87
+	android:theme
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:48:13-48
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.5.0] /home/saapo/.gradle/caches/9.3.1/transforms/574333b1959029073f7d56e81bbb4b43/transformed/credentials-play-services-auth-1.5.0/AndroidManifest.xml:43:13-97
+uses-permission#android.permission.USE_BIOMETRIC
+ADDED from [androidx.biometric:biometric:1.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/0c2a23752279cc424c5319a162f1d6b4/transformed/biometric-1.1.0/AndroidManifest.xml:24:5-72
+	android:name
+		ADDED from [androidx.biometric:biometric:1.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/0c2a23752279cc424c5319a162f1d6b4/transformed/biometric-1.1.0/AndroidManifest.xml:24:22-69
+uses-permission#android.permission.USE_FINGERPRINT
+ADDED from [androidx.biometric:biometric:1.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/0c2a23752279cc424c5319a162f1d6b4/transformed/biometric-1.1.0/AndroidManifest.xml:27:5-74
+	android:name
+		ADDED from [androidx.biometric:biometric:1.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/0c2a23752279cc424c5319a162f1d6b4/transformed/biometric-1.1.0/AndroidManifest.xml:27:22-71
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:33:9-37:51
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:35:13-36
+	android:visibleToInstantApps
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:37:13-48
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/7e7ec457a38f64f9cb08a0fc18e67e8e/transformed/play-services-auth-21.1.1/AndroidManifest.xml:34:13-89
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar
+ADDED from [com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:17:13-19:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:19:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:18:17-122
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar
+ADDED from [com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:27.1.0] /home/saapo/.gradle/caches/9.3.1/transforms/fea52b3b368668d9ee1905bbad15553a/transformed/firebase-firestore-27.1.0/AndroidManifest.xml:21:17-111
+uses-permission#com.google.android.providers.gsf.permission.READ_GSERVICES
+ADDED from [com.google.android.recaptcha:recaptcha:18.6.1] /home/saapo/.gradle/caches/9.3.1/transforms/1d8063cf5119835efbcef8a46e3b2d86/transformed/recaptcha-18.6.1/AndroidManifest.xml:9:5-98
+	android:name
+		ADDED from [com.google.android.recaptcha:recaptcha:18.6.1] /home/saapo/.gradle/caches/9.3.1/transforms/1d8063cf5119835efbcef8a46e3b2d86/transformed/recaptcha-18.6.1/AndroidManifest.xml:9:22-95
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:23.0.0] /home/saapo/.gradle/caches/9.3.1/transforms/d51e0d23ebea11f50f1aabe324a7a070/transformed/firebase-common-23.0.0/AndroidManifest.xml:36:17-109
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/40fb06690a99ff1b068ca10613c1ba80/transformed/play-services-base-18.9.0/AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/40fb06690a99ff1b068ca10613c1ba80/transformed/play-services-base-18.9.0/AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/40fb06690a99ff1b068ca10613c1ba80/transformed/play-services-base-18.9.0/AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/40fb06690a99ff1b068ca10613c1ba80/transformed/play-services-base-18.9.0/AndroidManifest.xml:20:19-85
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/42a9c05e34fe15d27a766772b9b5511a/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/42a9c05e34fe15d27a766772b9b5511a/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/3bc236548f45b7f6581b147ad3b1bedb/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/saapo/.gradle/caches/9.3.1/transforms/3bc236548f45b7f6581b147ad3b1bedb/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/saapo/.gradle/caches/9.3.1/transforms/3ad90200d9edafadb76c24fcb48d7e71/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+permission#com.aistudio.vozsegura.vxkrmq.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+uses-permission#com.aistudio.vozsegura.vxkrmq.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /home/saapo/.gradle/caches/9.3.1/transforms/c72b9ecc0a74e8516376df831f834d23/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/42a9c05e34fe15d27a766772b9b5511a/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/42a9c05e34fe15d27a766772b9b5511a/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/saapo/.gradle/caches/9.3.1/transforms/42a9c05e34fe15d27a766772b9b5511a/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/3cb1ced6bc50562e278849ab70c09272/transformed/play-services-basement-18.9.0/AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/3cb1ced6bc50562e278849ab70c09272/transformed/play-services-basement-18.9.0/AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.9.0] /home/saapo/.gradle/caches/9.3.1/transforms/3cb1ced6bc50562e278849ab70c09272/transformed/play-services-basement-18.9.0/AndroidManifest.xml:22:13-58
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/saapo/.gradle/caches/9.3.1/transforms/a75d8e97355b949b1f1dbfb60cdc98df/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+activity#com.google.android.play.core.common.PlayCoreDialogWrapperActivity
+ADDED from [com.google.android.play:core-common:2.0.3] /home/saapo/.gradle/caches/9.3.1/transforms/ae41b191ae603b061b0f6e21f21be660/transformed/core-common-2.0.3/AndroidManifest.xml:14:9-18:65
+	android:stateNotNeeded
+		ADDED from [com.google.android.play:core-common:2.0.3] /home/saapo/.gradle/caches/9.3.1/transforms/ae41b191ae603b061b0f6e21f21be660/transformed/core-common-2.0.3/AndroidManifest.xml:17:13-42
+	android:exported
+		ADDED from [com.google.android.play:core-common:2.0.3] /home/saapo/.gradle/caches/9.3.1/transforms/ae41b191ae603b061b0f6e21f21be660/transformed/core-common-2.0.3/AndroidManifest.xml:16:13-37
+	android:theme
+		ADDED from [com.google.android.play:core-common:2.0.3] /home/saapo/.gradle/caches/9.3.1/transforms/ae41b191ae603b061b0f6e21f21be660/transformed/core-common-2.0.3/AndroidManifest.xml:18:13-62
+	android:name
+		ADDED from [com.google.android.play:core-common:2.0.3] /home/saapo/.gradle/caches/9.3.1/transforms/ae41b191ae603b061b0f6e21f21be660/transformed/core-common-2.0.3/AndroidManifest.xml:15:13-93
