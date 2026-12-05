@@ -13,15 +13,15 @@ Repositório oficial do aplicativo android Respeita aí, que tem como objetivo a
 ## Demo
 
 <p align="left">
-  <img src="assets/TelaInicial.png" alt="Tela Inicial" width="500" />
+  <img src="TelaInicial.png" alt="Tela Inicial" width="500" />
 </p>
 
 <p align="center">
-  <img src="assets/PainelDaEscola.png" alt="Tela Inicial" width="500" />
+  <img src="PainelDaEscola.png" alt="Tela Inicial" width="500" />
 </p>
 
 <p align="right">
-  <img src="assets/EspaçoDoAluno.png" alt="Tela Inicial" width="500" />
+  <img src="EspaçoDoAluno.png" alt="Tela Inicial" width="500" />
 </p>
 
 
