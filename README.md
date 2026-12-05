@@ -1,6 +1,6 @@
 # Respeita Aí!
 
-<p align="right">
+<p align="left">
   <img src="app/src/main/res/mipmap-hdpi/respeita_ai_icone_foreground.webp" alt="Tela Inicial" width="200" />
 </p>
 
